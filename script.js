@@ -1,8 +1,8 @@
-const status = document.getElementById("status")
-const enterBtn = document.getElementById("enterBtn")
+const status = document.getElementById("status");
+const enterBtn = document.getElementById("enterBtn");
 
 enterBtn.addEventListener("click", function() {
-	const h1 = document.createElement("h1")
-	h1.textContent = "Eneterd Metaverse"
-	status.replaceWith(h1)
-})
+    const h1 = document.createElement("h1");
+    h1.textContent = "Entered Metaverse";
+    status.replaceWith(h1);
+});
